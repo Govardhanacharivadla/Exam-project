@@ -1,0 +1,7 @@
+body{ font-family: Arial, sans-serif; padding: 16px; }
+.container{ max-width: 600px; margin: auto }
+.exam-container{ max-width: 800px; margin: auto }
+.header{ display:flex; justify-content:space-between; align-items:center }
+.options{ margin-top: 8px }
+.controls{ margin-top: 12px }
+button{ margin-right: 8px }
